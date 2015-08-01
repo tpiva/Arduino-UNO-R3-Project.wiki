@@ -1,11 +1,13 @@
-# Some simple projects doing for initial learn.
+Some simple projects doing for initial learn.
 
-## Project 1
-How to turn on an led, learn about **setup and loop method** and how set pin to turn on LED.
+1. LED projects
+2. Other projects
 
-## Project 2
-## Project 3
-## Project 4
-## Project 5
-## Project 6
-## Project 7
+### LED project
+
+Those projects are how manipulate LED components, turn on/off, pulse them and make async. Those are important to undestand configuration, **setup/loop method** to do instructions for Hardware and know the principal commands to set _led port_.
+
+
+### Other project
+
+There are 3 projects, about other hardware components as LDR, LM35 and manipulate of Serial datas on Software side. Those were make after know the base commands on software learn on LED project.
